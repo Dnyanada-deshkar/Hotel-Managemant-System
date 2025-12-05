@@ -1,0 +1,30 @@
+.Simple Queries
+
+- List all rooms that are currently occupied.
+- List all rooms that are currently available.
+- Find all guests who have checked in today.
+- Show upcoming check-ins for the next 7 days.
+- Show upcoming check-outs for the next 7 days.
+- List all reservations that are pending confirmation.
+- Show all cancelled bookings.
+- Which hotel has the highest rating?
+- Show the discount codes that give more than 20% off
+
+
+.Moderate Queries
+
+- Retrieve the complete booking history of a particular guest.
+- Display all unpaid bills for currently staying guests.
+- Find the average price per night for each room type.
+- List all bookings along with the hotel name and room number.
+- Show customers who gave feedback with less than 3 stars.
+- Show all payments made by credit card.
+- List all food items grouped by category with their average price.
+
+
+.Advanced Queries
+
+- Show total revenue generated in the current month.
+- Show the most frequently booked room type.
+- Find the total amount spent by each customer.
+- Find customers who booked more than one room at the same time.
